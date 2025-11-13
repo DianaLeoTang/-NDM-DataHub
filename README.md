@@ -36,7 +36,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/NelsonClark/FoodOmicsToolkit.git
+git clone https://github.com/DianaLeoTang/-NDM-DataHub.git
 cd FoodOmicsToolkit
 
 # 安装Python依赖
@@ -237,7 +237,7 @@ recommendations = toolkit.get_personalized_foods(
   author={NelsonClark},
   title={FoodOmicsToolkit: Nutrition Dark Matter Data Integration Toolkit},
   year={2025},
-  url={https://github.com/NelsonClark/FoodOmicsToolkit},
+  url={https://github.com/DianaLeoTang/-NDM-DataHub},
   version={1.0.0}
 }
 ```
@@ -256,7 +256,7 @@ recommendations = toolkit.get_personalized_foods(
 
 ## 🐛 问题反馈
 
-发现bug或有功能建议？请[提交Issue](https://github.com/NelsonClark/FoodOmicsToolkit/issues)
+发现bug或有功能建议？请[提交Issue](https://github.com/DianaLeoTang/-NDM-DataHub/issues)
 
 ## 📜 许可证
 
@@ -287,13 +287,13 @@ recommendations = toolkit.get_personalized_foods(
 
 ## 📊 项目统计
 
-![GitHub stars](https://img.shields.io/github/stars/NelsonClark/FoodOmicsToolkit?style=social)
-![GitHub forks](https://img.shields.io/github/forks/NelsonClark/FoodOmicsToolkit?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/NelsonClark/FoodOmicsToolkit?style=social)
+![GitHub stars](https://img.shields.io/github/stars/DianaLeoTang/-NDM-DataHub?style=social)
+![GitHub forks](https://img.shields.io/github/forks/DianaLeoTang/-NDM-DataHub?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/DianaLeoTang/-NDM-DataHub?style=social)
 
-![GitHub last commit](https://img.shields.io/github/last-commit/NelsonClark/FoodOmicsToolkit)
-![GitHub issues](https://img.shields.io/github/issues/NelsonClark/FoodOmicsToolkit)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/NelsonClark/FoodOmicsToolkit)
+![GitHub last commit](https://img.shields.io/github/last-commit/DianaLeoTang/-NDM-DataHub)
+![GitHub issues](https://img.shields.io/github/issues/DianaLeoTang/-NDM-DataHub)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/DianaLeoTang/-NDM-DataHub)
 
 ---
 
