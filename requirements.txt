@@ -1,0 +1,73 @@
+# FoodOmicsToolkit - Python依赖包
+# 更新日期: 2025-01-15
+
+# 核心依赖
+pandas>=1.5.0
+numpy>=1.21.0
+requests>=2.28.0
+
+# 数据处理
+openpyxl>=3.0.0          # Excel读写
+xlrd>=2.0.0              # 旧版Excel支持
+lxml>=4.9.0              # XML解析
+beautifulsoup4>=4.11.0   # HTML解析
+
+# 化学信息学
+pubchempy>=1.0.4         # PubChem API客户端
+rdkit>=2022.9.1          # 化学结构处理（可选，较大）
+
+# 数据库客户端
+drugbank-downloader>=0.2.0  # DrugBank下载器
+# suds-py3>=1.4.0          # BRENDA SOAP客户端（可选）
+
+# 可视化
+matplotlib>=3.5.0
+seaborn>=0.12.0
+plotly>=5.10.0           # 交互式图表
+
+# 网络分析
+networkx>=2.8.0          # 网络图分析
+igraph>=0.10.0           # 高性能网络分析（可选）
+
+# 机器学习（可选）
+scikit-learn>=1.1.0
+scipy>=1.9.0
+
+# Jupyter支持
+jupyter>=1.0.0
+notebook>=6.4.0
+ipywidgets>=8.0.0
+
+# 数据库
+sqlalchemy>=1.4.0        # SQL ORM
+sqlite3                  # SQLite（Python内置）
+
+# 实用工具
+tqdm>=4.64.0             # 进度条
+python-dotenv>=0.20.0    # 环境变量管理
+pyyaml>=6.0              # YAML配置文件
+
+# 测试
+pytest>=7.1.0
+pytest-cov>=3.0.0
+
+# 开发工具（可选）
+black>=22.0.0            # 代码格式化
+flake8>=5.0.0            # 代码检查
+mypy>=0.971              # 类型检查
+
+# 文档生成（可选）
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
+
+# API速率限制
+ratelimit>=2.2.1
+
+# 进度持久化
+joblib>=1.2.0
+
+# HTTP缓存
+requests-cache>=0.9.0
+
+# 命令行界面
+click>=8.1.0
